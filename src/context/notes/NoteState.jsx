@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import NoteContext from "./noteContext";
 
 const NoteState = (props) => {
-    const host = "https://inotebook-production-c38bfc5d.up.railway.app/api/auth/login"
+    const host = "https://inotebook-production-c38bfc5d.up.railway.app";
     const noteInitial = [];
     const [notes, setNotes] = useState(noteInitial);
 
