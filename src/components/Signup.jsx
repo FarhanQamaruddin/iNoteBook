@@ -29,7 +29,7 @@ const Signup = (props) => {
     }
     setLoading(true);
     try {
-      const response = await fetch("http://localhost:5000/api/auth/createUser", {
+        const response = await fetch("https://inotebook-production-c38bfc5d.up.railway.app/api/auth/login", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
