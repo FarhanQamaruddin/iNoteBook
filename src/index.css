@@ -2524,23 +2524,27 @@ textarea.form-control { resize: vertical; min-height: 96px; }
    }
  }
 
- @media (max-width: 575.98px) {
-   .nb-auth-card {
-     padding: 1.9rem 1.35rem 1.5rem;
-   }
+@media (max-width: 575.98px) {
+  .nb-auth {
+    min-height: calc(100dvh - 76px);
+    padding: 1.25rem .85rem;
+  }
+  .nb-auth-card {
+    padding: 1.75rem 1.2rem 1.4rem;
+    border-radius: 20px;
+  }
+  .alert {
+    left: 12px;
+    right: 12px;
+    top: 76px;
+    max-width: none;
+  }
+  .nb-nav-right {
+    flex-wrap: wrap;
+    gap: .5rem;
+  }
+}
 
-   .alert {
-     left: 12px;
-     right: 12px;
-     top: 76px;
-     max-width: none;
-   }
-
-   .nb-nav-right {
-     flex-wrap: wrap;
-     gap: .5rem;
-   }
- }
 
  @media (prefers-reduced-motion: reduce) {
 
